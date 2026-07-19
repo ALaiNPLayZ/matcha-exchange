@@ -16,7 +16,7 @@ the real file's opening bytes.
 - [x] LOBSTER sample data downloaded and inspected (AMZN 2012-06-21 L10, hash-verified;
       269 748 messages — see ADR-003)
 - [x] ITCH sample availability checked (emi.nasdaq.com) — AVAILABLE; 12302019.NASDAQ_ITCH50.gz
-      (3.52 GB) chosen and downloading; decision recorded (ADR-003)
+      downloaded (3 524 013 057 bytes, gzip -t OK); decision recorded (ADR-003)
 - [x] docs seeded (concepts INDEX, features INDEX, decisions.md ADR-001..003, build-log 001)
 
 ## Phase 1 — ITCH parser + L3 book reconstruction

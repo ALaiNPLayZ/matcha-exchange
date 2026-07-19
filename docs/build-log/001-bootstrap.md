@@ -13,8 +13,8 @@
   `matcha_core` interface library. Catch2 v3.7.1 + benchmark v1.9.1 via FetchContent,
   pinned tags (ADR-002).
 - **Data**: LOBSTER AMZN 2012-06-21 level-10 message+orderbook CSVs (oracle for Phase 1),
-  hash-verified; Nasdaq `12302019.NASDAQ_ITCH50.gz` full-day ITCH 5.0 capture (3.52 GB)
-  download started from emi.nasdaq.com.
+  hash-verified; Nasdaq `12302019.NASDAQ_ITCH50.gz` full-day ITCH 5.0 capture downloaded
+  from emi.nasdaq.com — 3 524 013 057 bytes, `gzip -t` integrity check passed.
 - **Docs**: concept notes `limit-order-book` and `itch-and-lobster-data`; seeded
   `concepts/INDEX.md`, `features/INDEX.md`, `decisions.md` (ADR-001..003); README;
   `.clang-format`.
