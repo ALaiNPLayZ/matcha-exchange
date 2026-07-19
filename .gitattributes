@@ -1,0 +1,4 @@
+# Everything this repo builds runs in WSL/Linux — keep LF in working copies too,
+# or bash scripts and byte-exact golden files break on Windows checkouts.
+* text=auto eol=lf
+*.sh text eol=lf
