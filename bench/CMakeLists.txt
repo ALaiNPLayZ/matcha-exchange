@@ -1,0 +1,2 @@
+add_executable(matcha_bench bench_walking_skeleton.cpp)
+target_link_libraries(matcha_bench PRIVATE matcha_core benchmark::benchmark_main)
