@@ -1,0 +1,15 @@
+# build artifacts
+build/
+cmake-build-*/
+.cache/
+compile_commands.json
+
+# market data — never commit (large; document sources in docs instead)
+data/
+
+# editor/os noise
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
