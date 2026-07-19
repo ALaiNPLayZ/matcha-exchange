@@ -1,17 +1,23 @@
 # Matcha — Progress Tracker (single source of truth)
 
-**Current phase:** Phase 0 — not started
-**Next up:** First Session Bootstrap (see CLAUDE.md): repo init, WSL2 toolchain walking
-skeleton, data downloads, seed docs.
+**Current phase:** Phase 0 — done (built + tested); phase gate (oral exam on the two concept
+notes) still to pass before Phase 1 code.
+**Next up:** Phase 0 oral exam (say "quiz me"), then Phase 1 step 1: `itch-parser` feature
+dossier (Plan section first), concept note on binary layouts/endianness, and the first
+increment — frame the length-prefixed ITCH stream and parse `S`/`R` messages, tested against
+the real file's opening bytes.
 
 ---
 
 ## Phase 0 — Bootstrap
-- [ ] git repo + skeleton + README stub
-- [ ] WSL2 toolchain proven (build + 1 test + 1 benchmark run green)
-- [ ] LOBSTER sample data downloaded and inspected
-- [ ] ITCH sample availability checked (emi.nasdaq.com) — decision recorded
-- [ ] docs seeded (concepts INDEX, decisions.md, build-log 001)
+- [x] git repo + skeleton + README stub
+- [x] WSL2 toolchain proven (build + 1 test + 1 benchmark run green) — Ubuntu 24.04,
+      gcc 13.3, cmake 3.28, ninja 1.11; daily loop = `tools/wsl-build.sh [test|bench]`
+- [x] LOBSTER sample data downloaded and inspected (AMZN 2012-06-21 L10, hash-verified;
+      269 748 messages — see ADR-003)
+- [x] ITCH sample availability checked (emi.nasdaq.com) — AVAILABLE; 12302019.NASDAQ_ITCH50.gz
+      (3.52 GB) chosen and downloading; decision recorded (ADR-003)
+- [x] docs seeded (concepts INDEX, features INDEX, decisions.md ADR-001..003, build-log 001)
 
 ## Phase 1 — ITCH parser + L3 book reconstruction
 - [ ] Binary message parser (Add/Execute/Cancel/Delete/Replace/system events)
@@ -50,3 +56,4 @@ skeleton, data downloads, seed docs.
 ## Session log
 | # | Date | What happened | Build-log entry |
 |---|------|---------------|-----------------|
+| 1 | 2026-07-19 | Phase 0 bootstrap: Ubuntu 24.04 + toolchain installed, walking skeleton green (1 test, 1 bench), LOBSTER oracle + ITCH data secured (SPEC's availability expectation was inverted — see ADR-003), ext4 mirror build workflow measured & adopted (ADR-001), docs seeded | [001](docs/build-log/001-bootstrap.md) |
